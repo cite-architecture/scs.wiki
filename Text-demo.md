@@ -11,4 +11,5 @@ From a terminal in the root directory of the project:
 
 The following transcript is from a session in a second terminal window submitting HTTP requests to `localhost:8080` using [httpie](https://httpie.org/).
 
-![Terminal session](http://shot.holycross.edu/~nsmith/citescreenies/scs-session.png)
+![Terminal session](http://shot.holycross.edu/~nsmith/citescreenies/scs1.png)
+
